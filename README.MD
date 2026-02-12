@@ -18,3 +18,7 @@ MONGO_URI=mongodb+srv://<USER>:<PASS>@<CLUSTER>.mongodb.net/chatdb?retryWrites=t
 From chat-app/server:
 
 npm run dev
+5. for frotend
+Use VS Code Live Server:
+
+Open view/login.html with Live Server
