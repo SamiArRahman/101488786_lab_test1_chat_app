@@ -2,7 +2,7 @@
 - Node.js 
 - A MongoDB Atlas cluster (free tier is fine)
 1.
-git clone <YOUR_GITHUB_REPO_URL>
+git clone 
 cd chat-app/server
 2.
 npm install
